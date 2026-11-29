@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-11-28T16:50:40.610Z",
+  "updatedAt": "2026-11-29T16:54:50.772Z",
   "deals": [
     {
-      "id": "417",
-      "url": "https://t.me/francedealsdz/417",
-      "title": "IScooter IX7 Pro-1, double moteur, 48V, 17.5Ah, vitesse de 25",
-      "price": "424€",
+      "id": "435",
+      "url": "https://t.me/francedealsdz/435",
+      "title": "REDMAGIC Astra 2 Gaming Tablet",
+      "price": "797€",
       "code": "FRBF76",
       "region": "FR",
-      "postedAt": "2026-11-28T15:26:08+00:00"
+      "postedAt": "2026-11-29T16:09:28+00:00"
     },
     {
-      "id": "413",
-      "url": "https://t.me/francedealsdz/413",
-      "title": "Kukirin M4 Max Electric Scooter for Adults",
-      "price": "288€",
+      "id": "434",
+      "url": "https://t.me/francedealsdz/434",
+      "title": "Xiaomi Redmi Note 17 Pro Max 5g 8Gb 256Gb Smartphone European",
+      "price": "299€",
+      "code": "ESBF50",
+      "region": "ES",
+      "postedAt": "2026-11-29T15:57:23+00:00"
+    },
+    {
+      "id": "433",
+      "url": "https://t.me/francedealsdz/433",
+      "title": "HONOR MagicPad 3 Tablet EU Version 13.3'' 3K LCD 165Hz Display Pad",
+      "price": "333€",
       "code": "11FRBF60",
       "region": "FR",
-      "postedAt": "2026-11-28T15:10:56+00:00"
+      "postedAt": "2026-11-29T15:11:25+00:00"
     },
     {
-      "id": "411",
-      "url": "https://t.me/francedealsdz/411",
-      "title": "Processeur AMD Ryzen 7 7800X3D, version boîte, pour jeux, 8",
-      "price": "194€",
-      "code": "FRBF40",
+      "id": "432",
+      "url": "https://t.me/francedealsdz/432",
+      "title": "M4 Max Electric Scooter for Adults,48V18.2Ah Battery,800W",
+      "price": "289€",
+      "code": "11FRBF60",
       "region": "FR",
-      "postedAt": "2026-11-28T13:02:20+00:00"
-    },
-    {
-      "id": "410",
-      "url": "https://t.me/francedealsdz/410",
-      "title": "Aspirateur balai 2-en-1 Tineco Floor One S7 Stretch Ultra, 180°",
-      "price": "187€",
-      "code": null,
-      "region": "FR",
-      "postedAt": "2026-11-28T11:00:30+00:00"
+      "postedAt": "2026-11-29T15:11:19+00:00"
     }
   ]
 }
