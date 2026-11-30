@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-11-29T16:54:50.772Z",
+  "updatedAt": "2026-11-30T21:21:57.950Z",
   "deals": [
     {
-      "id": "435",
-      "url": "https://t.me/francedealsdz/435",
-      "title": "REDMAGIC Astra 2 Gaming Tablet",
-      "price": "797€",
+      "id": "454",
+      "url": "https://t.me/francedealsdz/454",
+      "title": "Téléphone de jeu REDMAGIC 12Pro, processeur Snapdragon 8 Elite",
+      "price": "791€",
       "code": "FRBF76",
       "region": "FR",
-      "postedAt": "2026-11-29T16:09:28+00:00"
+      "postedAt": "2026-11-30T18:16:13+00:00"
     },
     {
-      "id": "434",
-      "url": "https://t.me/francedealsdz/434",
-      "title": "Xiaomi Redmi Note 17 Pro Max 5g 8Gb 256Gb Smartphone European",
-      "price": "299€",
+      "id": "453",
+      "url": "https://t.me/francedealsdz/453",
+      "title": "Trottinette électrique iScooter i10Pro",
+      "price": "233.68€",
+      "code": "FRBF40",
+      "region": "FR",
+      "postedAt": "2026-11-30T16:40:58+00:00"
+    },
+    {
+      "id": "452",
+      "url": "https://t.me/francedealsdz/452",
+      "title": "Reloj OnePlus 2 Negro Acero, 32 GB, Batería de 100 Horas",
+      "price": "85€",
+      "code": "ESBF10",
+      "region": "ES",
+      "postedAt": "2026-11-30T13:55:46+00:00"
+    },
+    {
+      "id": "451",
+      "url": "https://t.me/francedealsdz/451",
+      "title": "KEPOW T5Lite Adult Electric Scooter 1000W 48V 18.2Ah Max 70KM",
+      "price": "252€",
       "code": "ESBF50",
       "region": "ES",
-      "postedAt": "2026-11-29T15:57:23+00:00"
-    },
-    {
-      "id": "433",
-      "url": "https://t.me/francedealsdz/433",
-      "title": "HONOR MagicPad 3 Tablet EU Version 13.3'' 3K LCD 165Hz Display Pad",
-      "price": "333€",
-      "code": "11FRBF60",
-      "region": "FR",
-      "postedAt": "2026-11-29T15:11:25+00:00"
-    },
-    {
-      "id": "432",
-      "url": "https://t.me/francedealsdz/432",
-      "title": "M4 Max Electric Scooter for Adults,48V18.2Ah Battery,800W",
-      "price": "289€",
-      "code": "11FRBF60",
-      "region": "FR",
-      "postedAt": "2026-11-29T15:11:19+00:00"
+      "postedAt": "2026-11-30T13:52:38+00:00"
     }
   ]
 }
