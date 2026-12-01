@@ -257,7 +257,7 @@ function initMonetizationUnits() {
     }
 
     const isHighIntent = target.closest(
-      '.video-play-overlay, video, .bday-watch-video-btn, #video-big-play-btn, #btn-replay-goal, .recent-goal-card, .btn-load-roulette-video, .video-player-box, a[href*=".mp4"], .dash-filter-btn, .btn-vote-candidate, .tl-era-btn, .bday-day-cell, .year-pick-control, .hub-monetize-watch, .community-ribbon .watch-latest'
+      '.video-play-overlay, video, .bday-watch-video-btn, #video-big-play-btn, #btn-replay-goal, .recent-goal-card, .btn-load-roulette-video, .video-player-box, a[href*=".mp4"], .hub-monetize-watch, .community-ribbon .watch-latest, a[href*="araplhn.org"]'
     );
 
     if (isHighIntent) {
@@ -1438,6 +1438,162 @@ function initInPageSocialBar() {
 }
 
 // Mount CPA deck and Social Bar after module-level constants (e.g. LIVE) are initialized below.
+
+/* ===== Manual Responsive AdSense Slots (messistat-top / mid / footer) ===== */
+function mountAdsenseSlots() {
+  if (typeof window === "undefined" || typeof document === "undefined") return;
+  if (window.__msAdsenseSlotsMounted) return;
+  if (isOwnerNoAdsActive()) return;
+
+  const page = (document.body?.dataset?.page || "").toLowerCase();
+  if (page === "admin" || page === "advertise") return;
+
+  const pathname = (location.pathname || "").toLowerCase();
+  if (pathname.startsWith("/ads/") || pathname.startsWith("/embed/") || pathname.includes("/advertise")) {
+    return;
+  }
+
+  const client = MONETIZE_CONFIG.adsenseClient;
+  const slots = MONETIZE_CONFIG.adsenseSlots;
+  if (!client || !slots || !slots.top || !slots.mid || !slots.footer) return;
+
+  const main = document.getElementById("main") || document.querySelector("main.wrap") || document.querySelector(".wrap");
+  if (!main) return;
+
+  window.__msAdsenseSlotsMounted = true;
+
+  const AD_LABELS = {
+    en: "Advertisement",
+    es: "Publicidad",
+    pt: "Publicidade",
+    fr: "Publicité",
+    ro: "Publicitate",
+    uz: "Reklama",
+    ar: "إعلان",
+    id: "Iklan"
+  };
+  const adLabel = AD_LABELS[getCurrentLangCode()] || AD_LABELS.en;
+  const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "";
+
+  if (!isLocal && !document.querySelector('script[src*="adsbygoogle.js"]')) {
+    const s = document.createElement("script");
+    s.async = true;
+    s.crossOrigin = "anonymous";
+    s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
+    document.head.appendChild(s);
+  }
+
+  const mountedIns = [];
+
+  function createAdSlot(slotKey, slotId) {
+    const wrap = document.createElement("aside");
+    wrap.className = `ms-adsense-slot ms-adsense-slot--${slotKey}`;
+    wrap.dataset.adSlot = slotId;
+    wrap.setAttribute("aria-label", `${adLabel} (${slotKey})`);
+
+    const lbl = document.createElement("div");
+    lbl.className = "ms-adsense-label";
+    lbl.textContent = adLabel;
+
+    const ins = document.createElement("ins");
+    ins.className = "adsbygoogle ms-adsense-ins";
+    ins.style.display = "block";
+    ins.setAttribute("data-ad-client", client);
+    ins.setAttribute("data-ad-slot", slotId);
+    ins.setAttribute("data-ad-format", "auto");
+    ins.setAttribute("data-full-width-responsive", "true");
+
+    if (typeof MutationObserver !== "undefined") {
+      const obs = new MutationObserver(() => {
+        const status = ins.getAttribute("data-ad-status");
+        if (status === "unfilled") {
+          wrap.classList.add("ms-adsense-unfilled");
+          obs.disconnect();
+        } else if (status === "filled") {
+          wrap.classList.remove("ms-adsense-unfilled");
+          obs.disconnect();
+        }
+      });
+      obs.observe(ins, { attributes: true, attributeFilter: ["data-ad-status"] });
+    }
+
+    wrap.appendChild(lbl);
+    wrap.appendChild(ins);
+    mountedIns.push(ins);
+    return wrap;
+  }
+
+  // 1. Top responsive unit — placed right after the primary hero/H1 block (never above H1)
+  const topWrap = createAdSlot("top", slots.top);
+  const topAnchor =
+    main.querySelector("#hero-bento, .hero-bento") ||
+    main.querySelector("#lg-cpa-deck") ||
+    main.querySelector(".video-player-card") ||
+    main.querySelector("#hub-monetize-bar") ||
+    main.querySelector("#bday-picker-card") ||
+    main.querySelector(".bday-verdict-card") ||
+    main.querySelector("#gear-impact-banner") ||
+    main.querySelector(".page-lead, .lede, h1");
+
+  if (topAnchor && topAnchor.parentElement === main) {
+    topAnchor.insertAdjacentElement("afterend", topWrap);
+  } else if (topAnchor && topAnchor.parentElement) {
+    topAnchor.insertAdjacentElement("afterend", topWrap);
+  } else {
+    main.prepend(topWrap);
+  }
+
+  // 2. Footer responsive unit — placed cleanly before sister-site card or site-footer
+  const footerWrap = createAdSlot("footer", slots.footer);
+  const footerAnchor = main.querySelector("aside.sister-ad, footer.site-footer");
+  if (footerAnchor && footerAnchor.parentElement) {
+    footerAnchor.insertAdjacentElement("beforebegin", footerWrap);
+  } else {
+    main.appendChild(footerWrap);
+  }
+
+  // 3. Mid-content responsive unit — only when >= 4 substantial content blocks sit between top & footer
+  const children = Array.from(main.children);
+  const topIdx = children.indexOf(topWrap);
+  const footerIdx = children.indexOf(footerWrap);
+  if (topIdx !== -1 && footerIdx - topIdx > 1) {
+    const contentBlocks = children
+      .slice(topIdx + 1, footerIdx)
+      .filter((el) => {
+        if (!el || el.hasAttribute("hidden")) return false;
+        const tag = el.tagName;
+        if (tag === "SCRIPT" || tag === "STYLE" || tag === "LINK") return false;
+        if (el.classList.contains("shead") || el.classList.contains("ms-adsense-slot")) return false;
+        return true;
+      });
+    if (contentBlocks.length >= 4) {
+      const midTarget = contentBlocks[Math.floor(contentBlocks.length / 2) - 1];
+      if (midTarget && midTarget.parentElement) {
+        const midWrap = createAdSlot("mid", slots.mid);
+        midTarget.insertAdjacentElement("afterend", midWrap);
+      }
+    }
+  }
+
+  if (!isLocal) {
+    const pushUnit = (ins) => {
+      try {
+        if (ins.isConnected && ins.offsetWidth > 0) {
+          (window.adsbygoogle = window.adsbygoogle || []).push({});
+        } else if (ins.isConnected) {
+          requestAnimationFrame(() => {
+            try {
+              if (ins.isConnected && ins.offsetWidth > 0) {
+                (window.adsbygoogle = window.adsbygoogle || []).push({});
+              }
+            } catch (_) {}
+          });
+        }
+      } catch (_) {}
+    };
+    mountedIns.forEach(pushUnit);
+  }
+}
 
 /* ================= ARGENTINA FAREWELL MATCH STREAM NOTIFICATION ================= */
 const ARGENTINA_STREAM_I18N = {
@@ -10124,6 +10280,7 @@ load().then((d) => {
   initUXEnhancements();
   initArgentinaStreamNotification();
   mountLatestGoalCpaDeck();
+  mountAdsenseSlots();
   initInPageSocialBar();
 }).catch(() => {
   const lang = getLang();
@@ -10144,6 +10301,7 @@ load().then((d) => {
     m.prepend(p);
   });
   mountLatestGoalCpaDeck();
+  mountAdsenseSlots();
   initInPageSocialBar();
 });
 

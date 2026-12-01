@@ -15110,3 +15110,58 @@ html[lang="ar"] .sister-ad { direction: rtl; }
     width: 100%;
   }
 }
+
+/* ---------- Manual Responsive AdSense Display Slots ---------- */
+.ms-adsense-slot {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 112px;
+  margin: 18px auto;
+  padding: 8px 10px 10px;
+  box-sizing: border-box;
+  border-radius: var(--radius, 10px);
+  border: 1px solid var(--line, #e2e5df);
+  background: var(--surface-solid, #ffffff);
+  overflow: hidden;
+  text-align: center;
+}
+[data-theme="dark"] .ms-adsense-slot {
+  background: #111114;
+  border-color: rgba(255, 255, 255, 0.09);
+}
+.ms-adsense-label {
+  font: 600 0.65rem/1.2 var(--font-body, system-ui, sans-serif);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted, #5c6357);
+  margin: 0 0 6px;
+}
+.ms-adsense-ins {
+  display: block;
+  width: 100%;
+  min-height: 90px;
+}
+.ms-adsense-slot.ms-adsense-unfilled {
+  display: none !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+@media (max-width: 640px) {
+  .ms-adsense-slot {
+    min-height: 100px;
+    margin: 14px auto;
+    padding: 6px 8px 8px;
+  }
+  .ms-adsense-ins {
+    min-height: 75px;
+  }
+}
+@media print {
+  .ms-adsense-slot {
+    display: none !important;
+  }
+}

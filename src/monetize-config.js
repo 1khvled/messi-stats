@@ -7,8 +7,13 @@
    before this module is imported.                                        */
 
 export const MONETIZE_CONFIG = {
-  /* Google AdSense publisher ID */
+  /* Google AdSense publisher ID & manual responsive display slots */
   adsenseClient: "ca-pub-8397501846754760",
+  adsenseSlots: {
+    top: "5622902191",
+    mid: "9455829280",
+    footer: "5516584275"
+  },
 
   /* Adsterra primary Smartlink — also used as fallback for all CPA CTAs */
   adsterraSmartlinkUrl: "https://araplhn.org/4/9c0421236e838b103398fe1f230fd98e",

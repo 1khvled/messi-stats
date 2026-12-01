@@ -333,6 +333,10 @@
       "destination": "/embed/on-this-day.html"
     },
     {
+      "source": "/embed/road-to-1000",
+      "destination": "/embed/road-to-1000.html"
+    },
+    {
       "source": "/es/data/:path*",
       "destination": "/data/:path*"
     },
