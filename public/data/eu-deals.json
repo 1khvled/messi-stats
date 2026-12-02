@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-11-30T21:21:57.950Z",
+  "updatedAt": "2026-12-02T05:44:22.394Z",
   "deals": [
     {
-      "id": "454",
-      "url": "https://t.me/francedealsdz/454",
-      "title": "Téléphone de jeu REDMAGIC 12Pro, processeur Snapdragon 8 Elite",
-      "price": "791€",
-      "code": "FRBF76",
-      "region": "FR",
-      "postedAt": "2026-11-30T18:16:13+00:00"
-    },
-    {
-      "id": "453",
-      "url": "https://t.me/francedealsdz/453",
-      "title": "Trottinette électrique iScooter i10Pro",
-      "price": "233.68€",
+      "id": "521",
+      "url": "https://t.me/francedealsdz/521",
+      "title": "Tineco Floor One S9 Master Aspirateur Laveur",
+      "price": "232€",
       "code": "FRBF40",
       "region": "FR",
-      "postedAt": "2026-11-30T16:40:58+00:00"
+      "postedAt": "2026-12-01T23:02:14+00:00"
     },
     {
-      "id": "452",
-      "url": "https://t.me/francedealsdz/452",
-      "title": "Reloj OnePlus 2 Negro Acero, 32 GB, Batería de 100 Horas",
-      "price": "85€",
-      "code": "ESBF10",
-      "region": "ES",
-      "postedAt": "2026-11-30T13:55:46+00:00"
+      "id": "520",
+      "url": "https://t.me/francedealsdz/520",
+      "title": "Aspirateur-laveur Tineco Floor ONE S7 PRO",
+      "price": "165€",
+      "code": "FRBF23",
+      "region": "FR",
+      "postedAt": "2026-12-01T20:33:20+00:00"
     },
     {
-      "id": "451",
-      "url": "https://t.me/francedealsdz/451",
-      "title": "KEPOW T5Lite Adult Electric Scooter 1000W 48V 18.2Ah Max 70KM",
-      "price": "252€",
-      "code": "ESBF50",
-      "region": "ES",
-      "postedAt": "2026-11-30T13:52:38+00:00"
+      "id": "518",
+      "url": "https://t.me/francedealsdz/518",
+      "title": "realme 14 Pro 5G 8/256 Go",
+      "price": "184€",
+      "code": "FRBF60",
+      "region": "FR",
+      "postedAt": "2026-12-01T18:44:12+00:00"
+    },
+    {
+      "id": "517",
+      "url": "https://t.me/francedealsdz/517",
+      "title": "HONOR Earbuds X10 Play",
+      "price": "12.14€",
+      "code": "OTSBF04",
+      "region": "FR",
+      "postedAt": "2026-12-01T17:32:17+00:00"
     }
   ]
 }
