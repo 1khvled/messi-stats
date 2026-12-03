@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-02T05:44:22.394Z",
+  "updatedAt": "2026-12-03T10:11:31.340Z",
   "deals": [
     {
-      "id": "521",
-      "url": "https://t.me/francedealsdz/521",
-      "title": "Tineco Floor One S9 Master Aspirateur Laveur",
-      "price": "232€",
+      "id": "588",
+      "url": "https://t.me/francedealsdz/588",
+      "title": "HONOR 600 Pro 5G Snapdragon 8 Elite Version EU",
+      "price": "537€",
+      "code": "ESBF68",
+      "region": "ES",
+      "postedAt": "2026-12-03T10:02:34+00:00"
+    },
+    {
+      "id": "587",
+      "url": "https://t.me/francedealsdz/587",
+      "title": "HONOR 600 5G EU Snapdragon 7 Gen4 6.57\" AMOLED",
+      "price": "339€",
+      "code": "ESBF50",
+      "region": "ES",
+      "postedAt": "2026-12-03T09:47:13+00:00"
+    },
+    {
+      "id": "586",
+      "url": "https://t.me/francedealsdz/586",
+      "title": "Scooter 3 roues OOTD T30 2x1600W 60V 31.2Ah",
+      "price": "1081.92€",
+      "code": "FRBF76",
+      "region": "FR",
+      "postedAt": "2026-12-03T08:17:18+00:00"
+    },
+    {
+      "id": "585",
+      "url": "https://t.me/francedealsdz/585",
+      "title": "Smartphone realme 16 Pro 5G, charge rapide 45W",
+      "price": "213€",
       "code": "FRBF40",
       "region": "FR",
-      "postedAt": "2026-12-01T23:02:14+00:00"
-    },
-    {
-      "id": "520",
-      "url": "https://t.me/francedealsdz/520",
-      "title": "Aspirateur-laveur Tineco Floor ONE S7 PRO",
-      "price": "165€",
-      "code": "FRBF23",
-      "region": "FR",
-      "postedAt": "2026-12-01T20:33:20+00:00"
-    },
-    {
-      "id": "518",
-      "url": "https://t.me/francedealsdz/518",
-      "title": "realme 14 Pro 5G 8/256 Go",
-      "price": "184€",
-      "code": "FRBF60",
-      "region": "FR",
-      "postedAt": "2026-12-01T18:44:12+00:00"
-    },
-    {
-      "id": "517",
-      "url": "https://t.me/francedealsdz/517",
-      "title": "HONOR Earbuds X10 Play",
-      "price": "12.14€",
-      "code": "OTSBF04",
-      "region": "FR",
-      "postedAt": "2026-12-01T17:32:17+00:00"
+      "postedAt": "2026-12-03T05:26:09+00:00"
     }
   ]
 }
