@@ -85,6 +85,7 @@ const escRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 // Guard for bare numerals: not part of a longer number, not an id/version/href,
 // not inside a path fragment. Keeps Goal932 / #932 / id="932" / ?v=932 / .931 intact.
 const bare = (n) => new RegExp(`(?<!font-weight:\\s*)(?<![\\dA-Za-z"#=.-])${escRe(n)}(?!\\d|\\s*[;}pxrem%])`, "g");
+const bareNoPlus = (n) => new RegExp(`(?<!font-weight:\\s*)(?<![\\dA-Za-z"#=.-])${escRe(n)}(?!\\d|\\+|\\s*[;}pxrem%])`, "g");
 // Guarded + requires a locale word for "goals" (so "47 trophies" is untouched).
 const gapNum = (n) =>
   new RegExp(
@@ -118,13 +119,13 @@ for (let n = club - 6; n < club; n++) push(bare(n), String(club), "club");
 // 3) Appearances in every separator format, format-preserving.
 for (const sep of [",", ".", " ", ""]) {
   for (let n = apps - 5; n < apps; n++) {
-    push(bare(fmt(n, sep)), fmt(apps, sep), "apps");
+    push(bareNoPlus(fmt(n, sep)), fmt(apps, sep), "apps");
   }
 }
 // French may use NBSP/space variants of the space separator.
 for (const sp of ["\u00A0", "\u202F"]) {
   for (let n = apps - 4; n < apps; n++) {
-    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d)`, "g"), `1${sp}${String(apps).slice(-3)}`, "apps-nb");
+    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d|\\+)`, "g"), `1${sp}${String(apps).slice(-3)}`, "apps-nb");
   }
 }
 
@@ -238,12 +239,12 @@ push(new RegExp(`(?<!\\d)${n}(?=\\s+(?:de\\s+|ta\\s+)?(?:goals?\\b|goles\\b|gols
 // Ronaldo's apps; bare "1,341" never occurs).
 for (const sep of [",", ".", " ", ""]) {
   for (let n = S.rApps - 3; n < S.rApps; n++) {
-    push(bare(fmt(n, sep)), fmt(S.rApps, sep), "rapps");
+    push(bareNoPlus(fmt(n, sep)), fmt(S.rApps, sep), "rapps");
   }
 }
 for (const sp of ["\u00A0", "\u202F"]) {
   for (let n = S.rApps - 3; n < S.rApps; n++) {
-    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d)`, "g"), `1${sp}${String(S.rApps).slice(-3)}`, "rapps-nb");
+    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d|\\+)`, "g"), `1${sp}${String(S.rApps).slice(-3)}`, "rapps-nb");
   }
 }
 // 8g) Leader badges: unit tells them apart — bare (+98) is G+A,
@@ -296,16 +297,16 @@ for (let n = ga - 2; n < ga; n++)
   push(new RegExp(`(?<!\\d)${fmt(n, ",")}(?=\\s+official(?: career)? goal contributions)`, "g"), fmt(ga, ","), "ga-bare");
 // Ronaldo G+A cell (bare/comma/dot/space forms; never carries "+").
 for (let n = S.rGa - 3; n < S.rGa; n++) {
-  for (const sep of [",", ".", " ", ""]) push(bare(fmt(n, sep)), fmt(S.rGa, sep), "rga");
+  for (const sep of [",", ".", " ", ""]) push(bareNoPlus(fmt(n, sep)), fmt(S.rGa, sep), "rga");
 }
 for (const sp of ["\u00A0", "\u202F"]) {
   for (let n = S.rGa - 3; n < S.rGa; n++) {
-    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d)`, "g"), `1${sp}${String(S.rGa).slice(-3)}`, "rga-nb");
+    push(new RegExp(`1${sp}${String(n).slice(-3)}(?!\\d|\\+)`, "g"), `1${sp}${String(S.rGa).slice(-3)}`, "rga-nb");
   }
 }
 // Transfermarkt G+A total ("1,377" was stale even before: 934+449=1383).
 for (let n = tmGa - 7; n < tmGa; n++)
-  push(bare(fmt(n, ",")), fmt(tmGa, ","), "tm-ga");
+  push(bareNoPlus(fmt(n, ",")), fmt(tmGa, ","), "tm-ga");
 // Miami G+A cell (goals + official assists, computed — was frozen at 150).
 push(
   new RegExp(
