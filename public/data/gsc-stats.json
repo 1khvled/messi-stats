@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T17:03:53.479Z",
+  "updatedAt": "2026-12-07T21:49:35.822Z",
   "source": "Google Search Console API",
   "primary": {
     "domain": "messistat.com",
     "siteUrl": "https://www.messistat.com/",
     "activeDays": 28,
-    "periodStart": "2026-11-09",
-    "periodEnd": "2026-12-06",
-    "periodLabel": "Nov 9 – Dec 6, 2026",
-    "chartRangeLabel": "Nov 29 – Dec 5",
-    "impressions": 209002,
-    "clicks": 807,
-    "ctr": 0.39,
+    "periodStart": "2026-11-10",
+    "periodEnd": "2026-12-07",
+    "periodLabel": "Nov 10 – Dec 7, 2026",
+    "chartRangeLabel": "Nov 30 – Dec 6",
+    "impressions": 216809,
+    "clicks": 821,
+    "ctr": 0.38,
     "avgPosition": 7.7,
     "peakDay": {
       "date": "2026-12-04",
@@ -19,20 +19,9 @@
       "impressions": 17556,
       "clicks": 52
     },
-    "wkGrowthPct": 34,
-    "trendLabel": "+34% wk/wk",
+    "wkGrowthPct": 13,
+    "trendLabel": "+13% wk/wk",
     "daily": [
-      {
-        "date": "2026-11-29",
-        "label": "Nov 29",
-        "impressions": 14435,
-        "clicks": 74,
-        "ctr": 0.51,
-        "position": 7.1,
-        "imprPct": 82,
-        "clickPct": 100,
-        "isPeak": true
-      },
       {
         "date": "2026-11-30",
         "label": "Nov 30",
@@ -41,7 +30,7 @@
         "ctr": 0.39,
         "position": 7.1,
         "imprPct": 80,
-        "clickPct": 74,
+        "clickPct": 86,
         "isPeak": true
       },
       {
@@ -52,7 +41,7 @@
         "ctr": 0.44,
         "position": 8.3,
         "imprPct": 83,
-        "clickPct": 86,
+        "clickPct": 100,
         "isPeak": true
       },
       {
@@ -63,7 +52,7 @@
         "ctr": 0.35,
         "position": 7.9,
         "imprPct": 78,
-        "clickPct": 65,
+        "clickPct": 75,
         "isPeak": true
       },
       {
@@ -74,7 +63,7 @@
         "ctr": 0.35,
         "position": 7.6,
         "imprPct": 65,
-        "clickPct": 54,
+        "clickPct": 63,
         "isPeak": false
       },
       {
@@ -85,18 +74,29 @@
         "ctr": 0.3,
         "position": 7.4,
         "imprPct": 100,
-        "clickPct": 70,
+        "clickPct": 81,
         "isPeak": true
       },
       {
         "date": "2026-12-05",
         "label": "Dec 5",
-        "impressions": 12421,
+        "impressions": 12426,
         "clicks": 43,
         "ctr": 0.35,
         "position": 8.2,
         "imprPct": 71,
-        "clickPct": 58,
+        "clickPct": 67,
+        "isPeak": false
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
+        "impressions": 9394,
+        "clicks": 39,
+        "ctr": 0.42,
+        "position": 8.2,
+        "imprPct": 54,
+        "clickPct": 61,
         "isPeak": false
       }
     ],
@@ -104,63 +104,63 @@
       {
         "code": "egy",
         "name": "Egypt",
-        "impressions": 11046,
+        "impressions": 11586,
         "clicks": 10,
         "pct": 100
       },
       {
         "code": "idn",
         "name": "Indonesia",
-        "impressions": 10988,
-        "clicks": 32,
-        "pct": 99
+        "impressions": 11347,
+        "clicks": 33,
+        "pct": 98
       },
       {
         "code": "usa",
         "name": "United States",
-        "impressions": 10621,
-        "clicks": 29,
-        "pct": 96
+        "impressions": 10837,
+        "clicks": 30,
+        "pct": 94
       },
       {
         "code": "bra",
         "name": "Brazil",
-        "impressions": 9996,
+        "impressions": 10320,
         "clicks": 28,
-        "pct": 90
+        "pct": 89
       },
       {
         "code": "ind",
         "name": "India",
-        "impressions": 8986,
-        "clicks": 26,
-        "pct": 81
+        "impressions": 9149,
+        "clicks": 24,
+        "pct": 79
       },
       {
-        "code": "mex",
-        "name": "Mexico",
-        "impressions": 7430,
-        "clicks": 10,
-        "pct": 67
+        "code": "arg",
+        "name": "Argentina",
+        "impressions": 5630,
+        "clicks": 17,
+        "pct": 49
       }
     ],
     "devices": [
       {
         "device": "mobile",
-        "impressions": 178151,
-        "clicks": 698,
+        "impressions": 184903,
+        "clicks": 720,
         "sharePct": 85
       },
       {
         "device": "desktop",
-        "impressions": 26153,
-        "clicks": 95,
-        "sharePct": 13
+        "impressions": 26963,
+        "clicks": 86,
+        "sharePct": 12
       },
       {
         "device": "tablet",
-        "impressions": 4698,
-        "clicks": 14,
+        "impressions": 4943,
+        "clicks": 15,
         "sharePct": 2
       }
     ]
@@ -168,12 +168,12 @@
   "partner": {
     "domain": "ronaldostats.site",
     "siteUrl": "sc-domain:ronaldostats.site",
-    "activeDays": 16,
+    "activeDays": 17,
     "periodStart": "2026-11-21",
-    "periodEnd": "2026-12-06",
-    "periodLabel": "Nov 21 – Dec 6, 2026",
-    "chartRangeLabel": "Nov 29 – Dec 5",
-    "impressions": 15509,
+    "periodEnd": "2026-12-07",
+    "periodLabel": "Nov 21 – Dec 7, 2026",
+    "chartRangeLabel": "Nov 30 – Dec 6",
+    "impressions": 15516,
     "clicks": 73,
     "ctr": 0.47,
     "avgPosition": 8.6,
@@ -186,17 +186,6 @@
     "wkGrowthPct": -100,
     "trendLabel": "5.5K/day peak",
     "daily": [
-      {
-        "date": "2026-11-29",
-        "label": "Nov 29",
-        "impressions": 9,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 47.6,
-        "imprPct": 64,
-        "clickPct": 4,
-        "isPeak": false
-      },
       {
         "date": "2026-11-30",
         "label": "Nov 30",
@@ -262,13 +251,24 @@
         "imprPct": 36,
         "clickPct": 4,
         "isPeak": false
+      },
+      {
+        "date": "2026-12-06",
+        "label": "Dec 6",
+        "impressions": 4,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 27.8,
+        "imprPct": 29,
+        "clickPct": 4,
+        "isPeak": false
       }
     ],
     "countries": [
       {
         "code": "bra",
         "name": "Brazil",
-        "impressions": 1714,
+        "impressions": 1715,
         "clicks": 4,
         "pct": 100
       },
@@ -296,9 +296,9 @@
       {
         "code": "prt",
         "name": "Portugal",
-        "impressions": 436,
+        "impressions": 441,
         "clicks": 5,
-        "pct": 25
+        "pct": 26
       },
       {
         "code": "esp",
@@ -311,13 +311,13 @@
     "devices": [
       {
         "device": "mobile",
-        "impressions": 12769,
+        "impressions": 12774,
         "clicks": 60,
         "sharePct": 82
       },
       {
         "device": "desktop",
-        "impressions": 2371,
+        "impressions": 2373,
         "clicks": 13,
         "sharePct": 15
       },
@@ -330,8 +330,8 @@
     ]
   },
   "combined": {
-    "impressions": 224511,
-    "clicks": 880,
+    "impressions": 232325,
+    "clicks": 894,
     "properties": 2
   }
 }

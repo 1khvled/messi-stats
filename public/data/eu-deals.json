@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-04T16:56:29.598Z",
+  "updatedAt": "2026-12-07T21:49:36.528Z",
   "deals": [
     {
-      "id": "667",
-      "url": "https://t.me/francedealsdz/667",
-      "title": "ADATA DDR4 RAM 8GBx2 3200MHz",
-      "price": "69.28€",
-      "code": "OTSBF08",
+      "id": "747",
+      "url": "https://t.me/francedealsdz/747",
+      "title": "Tablette gaming REDMAGIC Astra 2",
+      "price": "785€",
+      "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-03T23:14:59+00:00"
+      "postedAt": "2026-12-07T17:53:24+00:00"
     },
     {
-      "id": "666",
-      "url": "https://t.me/francedealsdz/666",
-      "title": "Meuleuse d'angle sans fil 12V",
-      "price": "10.86€",
-      "code": "OTSBF03",
+      "id": "746",
+      "url": "https://t.me/francedealsdz/746",
+      "title": "REDMAGIC 12Pro Snapdragon 8 Elite",
+      "price": "741€",
+      "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-03T23:05:07+00:00"
+      "postedAt": "2026-12-07T17:47:16+00:00"
     },
     {
-      "id": "665",
-      "url": "https://t.me/francedealsdz/665",
-      "title": "Support projecteur rotatif",
-      "price": "2.94€",
-      "code": null,
-      "region": "FR",
-      "postedAt": "2026-12-03T22:59:13+00:00"
+      "id": "745",
+      "url": "https://t.me/francedealsdz/745",
+      "title": "DJI Osmo Pocket 3 CMOS de 1 pulgada y 4K/120 fps",
+      "price": "257€",
+      "code": "ESCS28",
+      "region": "ES",
+      "postedAt": "2026-12-07T17:29:17+00:00"
     },
     {
-      "id": "664",
-      "url": "https://t.me/francedealsdz/664",
-      "title": "Microscope électronique numérique portable 1600X",
-      "price": "5.70€",
-      "code": "OTSBF03",
+      "id": "741",
+      "url": "https://t.me/francedealsdz/741",
+      "title": "DJI Osmo Pocket 3 Vlogging Camera 1-Inch Rotatable Touchscreen",
+      "price": "260€",
+      "code": "FRCS25",
       "region": "FR",
-      "postedAt": "2026-12-03T22:56:07+00:00"
+      "postedAt": "2026-12-07T17:05:15+00:00"
     }
   ]
 }
