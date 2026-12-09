@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-08T20:21:56.045Z",
+  "updatedAt": "2026-12-09T23:25:15.523Z",
   "deals": [
     {
-      "id": "778",
-      "url": "https://t.me/francedealsdz/778",
-      "title": "Trottinette électrique Kepow T5Lite",
-      "price": "249€",
-      "code": "ESCS28",
-      "region": "ES",
-      "postedAt": "2026-12-08T18:26:34+00:00"
-    },
-    {
-      "id": "777",
-      "url": "https://t.me/francedealsdz/777",
-      "title": "HONOR CHOICE X8i",
-      "price": "14.54€",
-      "code": "OTCS02",
-      "region": "FR",
-      "postedAt": "2026-12-08T18:08:20+00:00"
-    },
-    {
-      "id": "776",
-      "url": "https://t.me/francedealsdz/776",
+      "id": "820",
+      "url": "https://t.me/francedealsdz/820",
       "title": "Trottinette électrique Todimart T3",
       "price": "87€",
       "code": "FRCS10",
       "region": "FR",
-      "postedAt": "2026-12-08T17:38:18+00:00"
+      "postedAt": "2026-12-09T21:32:18+00:00"
     },
     {
-      "id": "775",
-      "url": "https://t.me/francedealsdz/775",
-      "title": "Patinette électrique Wildstride 350W 36V 7.8Ah",
-      "price": "106€",
+      "id": "819",
+      "url": "https://t.me/francedealsdz/819",
+      "title": "HONOR Magic Pad 3 Version Globale 13.3\" LCD 3K 165Hz Snapdragon...",
+      "price": "350€",
+      "code": "ESCS36",
+      "region": "ES",
+      "postedAt": "2026-12-09T21:17:15+00:00"
+    },
+    {
+      "id": "818",
+      "url": "https://t.me/francedealsdz/818",
+      "title": "Tableta Samsung Galaxy Tab A11 SM-X130 WiFi 4Go 64Go",
+      "price": "119€",
       "code": "ESCS09",
       "region": "ES",
-      "postedAt": "2026-12-08T17:20:17+00:00"
+      "postedAt": "2026-12-09T21:08:28+00:00"
+    },
+    {
+      "id": "814",
+      "url": "https://t.me/francedealsdz/814",
+      "title": "Samsung Galaxy Tab A11 WiFi Tablet SM-X133 Tab 4GB 64GB Tablet...",
+      "price": "107€",
+      "code": "FRCS10",
+      "region": "FR",
+      "postedAt": "2026-12-09T18:29:11+00:00"
     }
   ]
 }
