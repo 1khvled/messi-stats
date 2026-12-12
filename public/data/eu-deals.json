@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-11T01:30:32.566Z",
+  "updatedAt": "2026-12-12T01:28:36.344Z",
   "deals": [
     {
-      "id": "866",
-      "url": "https://t.me/francedealsdz/866",
-      "title": "🎫 Coupon : ESCS36",
-      "price": "336€",
-      "code": null,
-      "region": "ES",
-      "postedAt": "2026-12-10T23:20:18+00:00"
+      "id": "898",
+      "url": "https://t.me/francedealsdz/898",
+      "title": "OnePlus Pad 4 Tablette WiFi",
+      "price": "422€",
+      "code": "FRCS55",
+      "region": "FR",
+      "postedAt": "2026-12-11T22:47:31+00:00"
     },
     {
-      "id": "865",
-      "url": "https://t.me/francedealsdz/865",
-      "title": "UGREEN 9O Degree USB-C Cable PD 60W",
-      "price": "3.22€",
-      "code": null,
+      "id": "897",
+      "url": "https://t.me/francedealsdz/897",
+      "title": "IScooter IX4 Electric Scooter 48V 15Ah Battery 10 Inch Tubeless...",
+      "price": "283€",
+      "code": "FRCS28",
       "region": "FR",
-      "postedAt": "2026-12-10T21:53:14+00:00"
+      "postedAt": "2026-12-11T22:05:13+00:00"
     },
     {
-      "id": "864",
-      "url": "https://t.me/francedealsdz/864",
-      "title": "UGREEN Chargeur GaN 65W",
-      "price": "17.02€",
-      "code": "OTCS04",
+      "id": "896",
+      "url": "https://t.me/francedealsdz/896",
+      "title": "REDMAGIC 12Pro",
+      "price": "719€",
+      "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-10T21:44:15+00:00"
+      "postedAt": "2026-12-11T20:41:20+00:00"
     },
     {
-      "id": "863",
-      "url": "https://t.me/francedealsdz/863",
-      "title": "Xiaomi Redmi Note 14 Pro Plus 5G NFC",
-      "price": "224€",
-      "code": "FRCS25",
+      "id": "893",
+      "url": "https://t.me/francedealsdz/893",
+      "title": "Smartphone Nubia Z70S Ultra Édition Photographe",
+      "price": "392€",
+      "code": "FRCS39",
       "region": "FR",
-      "postedAt": "2026-12-10T21:05:18+00:00"
+      "postedAt": "2026-12-11T18:59:21+00:00"
     }
   ]
 }
