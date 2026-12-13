@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-12T01:28:36.344Z",
+  "updatedAt": "2026-12-13T00:00:16.061Z",
   "deals": [
     {
-      "id": "898",
-      "url": "https://t.me/francedealsdz/898",
-      "title": "OnePlus Pad 4 Tablette WiFi",
-      "price": "422€",
+      "id": "930",
+      "url": "https://t.me/francedealsdz/930",
+      "title": "Smartphone Realme 16 Pro 5G, appareil photo 200MP, batterie",
+      "price": "241€",
+      "code": "IFPTVV26",
+      "region": "FR",
+      "postedAt": "2026-12-12T22:50:10+00:00"
+    },
+    {
+      "id": "929",
+      "url": "https://t.me/francedealsdz/929",
+      "title": "Trottinette électrique IScooter W9Air 10 pouces",
+      "price": "191.36€",
+      "code": "FRCS25",
+      "region": "FR",
+      "postedAt": "2026-12-12T22:47:11+00:00"
+    },
+    {
+      "id": "928",
+      "url": "https://t.me/francedealsdz/928",
+      "title": "Realme GT 8 Pro 5G - Snapdragon 8 Elite Gen 5, 200MP, 7000mAh, 120W",
+      "price": "571€",
       "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-11T22:47:31+00:00"
+      "postedAt": "2026-12-12T22:29:11+00:00"
     },
     {
-      "id": "897",
-      "url": "https://t.me/francedealsdz/897",
-      "title": "IScooter IX4 Electric Scooter 48V 15Ah Battery 10 Inch Tubeless...",
-      "price": "283€",
-      "code": "FRCS28",
-      "region": "FR",
-      "postedAt": "2026-12-11T22:05:13+00:00"
-    },
-    {
-      "id": "896",
-      "url": "https://t.me/francedealsdz/896",
-      "title": "REDMAGIC 12Pro",
-      "price": "719€",
+      "id": "927",
+      "url": "https://t.me/francedealsdz/927",
+      "title": "Smartphone HONOR 600 Pro 5G - Version UE",
+      "price": "517€",
       "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-11T20:41:20+00:00"
-    },
-    {
-      "id": "893",
-      "url": "https://t.me/francedealsdz/893",
-      "title": "Smartphone Nubia Z70S Ultra Édition Photographe",
-      "price": "392€",
-      "code": "FRCS39",
-      "region": "FR",
-      "postedAt": "2026-12-11T18:59:21+00:00"
+      "postedAt": "2026-12-12T20:56:20+00:00"
     }
   ]
 }
