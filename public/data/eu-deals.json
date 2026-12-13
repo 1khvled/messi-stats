@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-13T00:00:16.061Z",
+  "updatedAt": "2026-12-13T23:44:35.906Z",
   "deals": [
     {
-      "id": "930",
-      "url": "https://t.me/francedealsdz/930",
-      "title": "Smartphone Realme 16 Pro 5G, appareil photo 200MP, batterie",
-      "price": "241€",
-      "code": "IFPTVV26",
+      "id": "957",
+      "url": "https://t.me/francedealsdz/957",
+      "title": "IScooter IX4 Electric Scooter 48V 15Ah Battery 10 Inch Tubeless...",
+      "price": "283€",
+      "code": "FRCS28",
       "region": "FR",
-      "postedAt": "2026-12-12T22:50:10+00:00"
+      "postedAt": "2026-12-13T21:26:06+00:00"
     },
     {
-      "id": "929",
-      "url": "https://t.me/francedealsdz/929",
-      "title": "Trottinette électrique IScooter W9Air 10 pouces",
-      "price": "191.36€",
-      "code": "FRCS25",
-      "region": "FR",
-      "postedAt": "2026-12-12T22:47:11+00:00"
-    },
-    {
-      "id": "928",
-      "url": "https://t.me/francedealsdz/928",
-      "title": "Realme GT 8 Pro 5G - Snapdragon 8 Elite Gen 5, 200MP, 7000mAh, 120W",
-      "price": "571€",
+      "id": "954",
+      "url": "https://t.me/francedealsdz/954",
+      "title": "Tablette de jeu REDMAGIC Astra 2 16/512 Go",
+      "price": "790€",
       "code": "FRCS55",
       "region": "FR",
-      "postedAt": "2026-12-12T22:29:11+00:00"
+      "postedAt": "2026-12-13T19:50:24+00:00"
     },
     {
-      "id": "927",
-      "url": "https://t.me/francedealsdz/927",
-      "title": "Smartphone HONOR 600 Pro 5G - Version UE",
-      "price": "517€",
-      "code": "FRCS55",
+      "id": "953",
+      "url": "https://t.me/francedealsdz/953",
+      "title": "Nouvelle montre connectée OnePlus Watch 2, écran AMOLED de 1,43",
+      "price": "78€",
+      "code": null,
       "region": "FR",
-      "postedAt": "2026-12-12T20:56:20+00:00"
+      "postedAt": "2026-12-13T19:14:17+00:00"
+    },
+    {
+      "id": "952",
+      "url": "https://t.me/francedealsdz/952",
+      "title": "Blackview WAVE 7C Smartphone 6.56\" HD+ 4+12Go/64Go",
+      "price": "78€",
+      "code": "FRCS05",
+      "region": "FR",
+      "postedAt": "2026-12-13T19:05:15+00:00"
     }
   ]
 }
