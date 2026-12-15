@@ -1746,8 +1746,7 @@ function generateHtml(lang) {
           },
           "sameAs": [
             "https://x.com/messistat1",
-            "https://twitter.com/messistat1",
-            "https://t.me/messistatdotcom"
+            "https://twitter.com/messistat1"
           ]
         }
       },
@@ -2401,9 +2400,6 @@ ${faqItemsHtml}
         <div class="support-actions">
           <a href="https://ko-fi.com/messistat" target="_blank" rel="noopener noreferrer" class="btn-support kofi">
             <span>${t.supportCta}</span>
-          </a>
-          <a href="https://t.me/messistatdotcom" target="_blank" rel="noopener noreferrer" class="btn-support tg">
-            <span>${lang === 'es' ? 'Canal de Telegram' : lang === 'pt' ? 'Canal no Telegram' : lang === 'fr' ? 'Chaîne Telegram' : lang === 'ro' ? 'Canal Telegram' : lang === 'uz' ? 'Telegram Kanali' : lang === 'ar' ? 'قناة تيليغرام' : lang === 'id' ? 'Saluran Telegram' : 'Join Telegram Channel'}</span>
           </a>
         </div>
       </div>
