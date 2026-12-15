@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-13T23:44:35.906Z",
+  "updatedAt": "2026-12-15T04:59:43.044Z",
   "deals": [
     {
-      "id": "957",
-      "url": "https://t.me/francedealsdz/957",
-      "title": "IScooter IX4 Electric Scooter 48V 15Ah Battery 10 Inch Tubeless...",
-      "price": "283€",
-      "code": "FRCS28",
-      "region": "FR",
-      "postedAt": "2026-12-13T21:26:06+00:00"
-    },
-    {
-      "id": "954",
-      "url": "https://t.me/francedealsdz/954",
-      "title": "Tablette de jeu REDMAGIC Astra 2 16/512 Go",
-      "price": "790€",
-      "code": "FRCS55",
-      "region": "FR",
-      "postedAt": "2026-12-13T19:50:24+00:00"
-    },
-    {
-      "id": "953",
-      "url": "https://t.me/francedealsdz/953",
-      "title": "Nouvelle montre connectée OnePlus Watch 2, écran AMOLED de 1,43",
-      "price": "78€",
+      "id": "968",
+      "url": "https://t.me/francedealsdz/968",
+      "title": "🎟️ Coupon: SBFR07",
+      "price": "76€",
       "code": null,
       "region": "FR",
-      "postedAt": "2026-12-13T19:14:17+00:00"
+      "postedAt": "2026-12-15T03:11:33+00:00"
     },
     {
-      "id": "952",
-      "url": "https://t.me/francedealsdz/952",
-      "title": "Blackview WAVE 7C Smartphone 6.56\" HD+ 4+12Go/64Go",
-      "price": "78€",
-      "code": "FRCS05",
+      "id": "967",
+      "url": "https://t.me/francedealsdz/967",
+      "title": "Hganus 60000mAh PowerBank 22.5W",
+      "price": "26€",
+      "code": null,
       "region": "FR",
-      "postedAt": "2026-12-13T19:05:15+00:00"
+      "postedAt": "2026-12-14T23:53:04+00:00"
+    },
+    {
+      "id": "966",
+      "url": "https://t.me/francedealsdz/966",
+      "title": "Samsung Galaxy Tab A11 WiFi Tablet SM-X133 Tab 4GB 64GB Tablet...",
+      "price": "104€",
+      "code": "SNFR13",
+      "region": "FR",
+      "postedAt": "2026-12-14T23:35:07+00:00"
+    },
+    {
+      "id": "965",
+      "url": "https://t.me/francedealsdz/965",
+      "title": "Realme C100 5g Smartphone 4+128Gb/256Gb Purple/Green 6600Mah Battery",
+      "price": "124€",
+      "code": "SNFR13",
+      "region": "FR",
+      "postedAt": "2026-12-14T23:20:09+00:00"
     }
   ]
 }
