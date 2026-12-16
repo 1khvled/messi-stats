@@ -1,43 +1,43 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-15T04:59:43.044Z",
+  "updatedAt": "2026-12-16T03:41:42.407Z",
   "deals": [
     {
-      "id": "968",
-      "url": "https://t.me/francedealsdz/968",
-      "title": "🎟️ Coupon: SBFR07",
-      "price": "76€",
-      "code": null,
+      "id": "986",
+      "url": "https://t.me/francedealsdz/986",
+      "title": "Smartphone Realme P4 Power 5G 10001mAh 80W",
+      "price": "263€",
+      "code": "SNFR29",
       "region": "FR",
-      "postedAt": "2026-12-15T03:11:33+00:00"
+      "postedAt": "2026-12-15T16:11:32+00:00"
     },
     {
-      "id": "967",
-      "url": "https://t.me/francedealsdz/967",
-      "title": "Hganus 60000mAh PowerBank 22.5W",
-      "price": "26€",
-      "code": null,
+      "id": "985",
+      "url": "https://t.me/francedealsdz/985",
+      "title": "Smartphone realme 16 Pro Plus 5G, 12/512 Go",
+      "price": "336€",
+      "code": "SNFR39",
       "region": "FR",
-      "postedAt": "2026-12-14T23:53:04+00:00"
+      "postedAt": "2026-12-15T15:17:23+00:00"
     },
     {
-      "id": "966",
-      "url": "https://t.me/francedealsdz/966",
-      "title": "Samsung Galaxy Tab A11 WiFi Tablet SM-X133 Tab 4GB 64GB Tablet...",
-      "price": "104€",
+      "id": "984",
+      "url": "https://t.me/francedealsdz/984",
+      "title": "Projecteur portable Magcubic HY300 Pro+ 8K Android 14",
+      "price": "32€",
+      "code": "SNFR02",
+      "region": "FR",
+      "postedAt": "2026-12-15T14:08:24+00:00"
+    },
+    {
+      "id": "981",
+      "url": "https://t.me/francedealsdz/981",
+      "title": "Smartphone realme 16 5G, batterie Titan 6550 mAh, processeur",
+      "price": "199€",
       "code": "SNFR13",
       "region": "FR",
-      "postedAt": "2026-12-14T23:35:07+00:00"
-    },
-    {
-      "id": "965",
-      "url": "https://t.me/francedealsdz/965",
-      "title": "Realme C100 5g Smartphone 4+128Gb/256Gb Purple/Green 6600Mah Battery",
-      "price": "124€",
-      "code": "SNFR13",
-      "region": "FR",
-      "postedAt": "2026-12-14T23:20:09+00:00"
+      "postedAt": "2026-12-15T11:53:21+00:00"
     }
   ]
 }
