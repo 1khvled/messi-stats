@@ -1,8 +1,26 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-16T18:54:34.273Z",
+  "updatedAt": "2026-12-18T14:58:24.274Z",
   "deals": [
+    {
+      "id": "997",
+      "url": "https://t.me/francedealsdz/997",
+      "title": "Tablette HONOR MagicPad 4, version européenne, batterie 10100",
+      "price": "568€",
+      "code": "FRCS39",
+      "region": "FR",
+      "postedAt": "2026-12-18T09:11:23+00:00"
+    },
+    {
+      "id": "995",
+      "url": "https://t.me/francedealsdz/995",
+      "title": "Blackview WAVE 7C Smartphone 6.56\" 5000mAh 16GB/64GB",
+      "price": "76€",
+      "code": "SNFR07",
+      "region": "FR",
+      "postedAt": "2026-12-17T15:47:41+00:00"
+    },
     {
       "id": "993",
       "url": "https://t.me/francedealsdz/993",
@@ -20,24 +38,6 @@
       "code": "SNFR39",
       "region": "FR",
       "postedAt": "2026-12-16T12:41:19+00:00"
-    },
-    {
-      "id": "990",
-      "url": "https://t.me/francedealsdz/990",
-      "title": "Trottinette électrique Adulte Pliable 249W 36V 7.8Ah",
-      "price": "91€",
-      "code": null,
-      "region": "FR",
-      "postedAt": "2026-12-16T07:41:20+00:00"
-    },
-    {
-      "id": "989",
-      "url": "https://t.me/francedealsdz/989",
-      "title": "Honor Pad X8b Tablet 11 Inches 4Gb/128Gb Wi-Fi 10100Mah Battery...",
-      "price": "150€",
-      "code": "SNFR13",
-      "region": "FR",
-      "postedAt": "2026-12-16T07:32:11+00:00"
     }
   ]
 }
