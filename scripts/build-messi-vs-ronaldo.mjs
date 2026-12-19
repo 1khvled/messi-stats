@@ -1940,38 +1940,6 @@ ${JSON.stringify(jsonLd, null, 2)}
       <p class="goat-verdict-summary">${t.verdictText}</p>
     </section>
 
-    <!-- Dedicated Live GOAT Community Poll Card -->
-    <section class="goat-poll-card" id="goat-community-poll" aria-label="${p.title}">
-      <div class="goat-poll-header">
-        <span class="goat-poll-badge">${p.badge}</span>
-        <h2 class="goat-poll-title">${p.title}</h2>
-        <p class="goat-poll-subtitle">${p.sub}</p>
-      </div>
-
-      <div class="goat-vote-buttons" id="goat-page-vote-buttons">
-        <button type="button" class="btn-vote-candidate messi" data-vote="messi" aria-label="${p.votePrefix}${p.messiName}">
-          <div class="candidate-badge-pill">${p.messiBadge}</div>
-          <div class="candidate-avatar-wrap">
-            <img src="/img/messi.webp" alt="Lionel Messi" class="candidate-avatar-img" width="76" height="76" loading="lazy" />
-          </div>
-          <span class="vote-name">${p.messiName}</span>
-          <span class="vote-subtitle">${p.messiDesc}</span>
-          <span class="vote-cta-action">${p.messiCta}</span>
-        </button>
-        <button type="button" class="btn-vote-candidate ronaldo" data-vote="ronaldo" aria-label="${p.votePrefix}${p.ronaldoName}">
-          <div class="candidate-badge-pill">${p.ronaldoBadge}</div>
-          <div class="candidate-avatar-wrap">
-            <img src="/img/ronaldo.webp" alt="Cristiano Ronaldo" class="candidate-avatar-img" width="76" height="76" loading="lazy" />
-          </div>
-          <span class="vote-name">${p.ronaldoName}</span>
-          <span class="vote-subtitle">${p.ronaldoDesc}</span>
-          <span class="vote-cta-action">${p.ronaldoCta}</span>
-        </button>
-      </div>
-
-      <div class="goat-vote-results" id="goat-page-vote-results" style="display:none;"></div>
-    </section>
-
     <!-- Broadcast Visual Head-to-Head Tug-of-War Arena -->
     <section class="rivalry-tug-arena card" id="rivalry-tug-arena" aria-label="${t.coreHeader}">
       <div class="tug-arena-head">

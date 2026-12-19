@@ -2060,65 +2060,6 @@ function initFanArcade() {
   }
 
   // 6. Hook Global GOAT Vote Controller
-  initGlobalGoatPoll();
-}
-
-function initGlobalGoatPoll() {
-  const voteBtns = document.querySelectorAll(".btn-vote-candidate");
-  if (!voteBtns.length) return;
-
-  const VOTE_KEY = "messistat_goat_vote";
-  const renderVoteResults = (voted) => {
-    const baseMessi = 18450 + (voted === "messi" ? 1 : 0);
-    const baseRonaldo = 6820 + (voted === "ronaldo" ? 1 : 0);
-    const total = baseMessi + baseRonaldo;
-    const messiPct = Math.round((baseMessi / total) * 100);
-    const ronaldoPct = 100 - messiPct;
-
-    document.querySelectorAll(".goat-vote-buttons").forEach((box) => (box.style.display = "none"));
-    document.querySelectorAll(".goat-vote-results").forEach((resBox) => {
-      resBox.style.display = "block";
-      resBox.innerHTML = `
-        <div class="goat-results-wrap animate-pop">
-          <div class="goat-bar-row">
-            <span class="bar-candidate-title">Messi (<b>${messiPct}%</b>)</span>
-            <div class="goat-bar-track">
-              <div class="goat-bar-fill messi" style="width:${messiPct}%;"></div>
-            </div>
-            <span class="bar-vote-count">${baseMessi.toLocaleString()} votes</span>
-          </div>
-          <div class="goat-bar-row">
-            <span class="bar-candidate-title">Ronaldo (<b>${ronaldoPct}%</b>)</span>
-            <div class="goat-bar-track">
-              <div class="goat-bar-fill ronaldo" style="width:${ronaldoPct}%;"></div>
-            </div>
-            <span class="bar-vote-count">${baseRonaldo.toLocaleString()} votes</span>
-          </div>
-          <div class="goat-vote-meta">
-            <span class="vote-confirmed-tag">✓ Your vote was recorded (${total.toLocaleString()} total community votes)</span>
-            <a href="https://twitter.com/intent/tweet?text=${encodeURIComponent(`I just voted in the Lionel Messi vs Cristiano Ronaldo GOAT poll on MessiStat! Compare their official ${LIVE.goals} vs ${LIVE.rGoals} career stats:`)}&url=${encodeURIComponent(window.location.href)}" target="_blank" rel="noopener noreferrer" class="btn-share-poll-vote">
-              <span>Share Verdict</span>
-            </a>
-          </div>
-        </div>
-      `;
-    });
-  };
-
-  try {
-    const existingVote = localStorage.getItem(VOTE_KEY);
-    if (existingVote) renderVoteResults(existingVote);
-  } catch (_) {}
-
-  voteBtns.forEach((btn) => {
-    btn.onclick = () => {
-      const choice = btn.getAttribute("data-vote");
-      try {
-        localStorage.setItem(VOTE_KEY, choice);
-      } catch (_) {}
-      renderVoteResults(choice);
-    };
-  });
 }
 
 function initAchievementsQuiz() {
@@ -2621,7 +2562,6 @@ function initLanguageAndMobileTopBar() {
     initDonationPopup();
     initArgentinaStreamNotification();
     initFanArcade();
-    initGlobalGoatPoll();
   } catch (_) {}
 
   // 4. Device & Location-Based Language View Detection
@@ -4354,7 +4294,7 @@ function initBentoEraExplorer(d) {
 
   const ERA_DATA = {
     all: {
-      nums: [937, 409, 1346, 1185, 47, 8],
+      nums: [LIVE.goals, LIVE.assists, LIVE.ga, LIVE.apps, LIVE.trophies, 8],
       subs: null
     },
     barcelona: {
