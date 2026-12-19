@@ -873,17 +873,31 @@ export function syncLatestGoalHtml() {
           const yr = String(g.date || "").slice(0, 4) || "2026";
           const shortComp = g.competition === "International Friendly" ? "Friendly" : g.competition;
           node.name = g.team + " vs " + g.opponent + " (" + shortComp + " " + yr + ")";
+          node.description = NAR.videoDesc || `${g.team} vs ${g.opponent} (${shortComp} ${yr}) — Lionel Messi Goal #${seniorGoals} (${g.score}).`;
+          node.image = `https://www.messistat.com/img/og-messi.jpg?v=${seniorGoals}`;
+          node.eventAttendanceMode = "https://schema.org/OfflineEventAttendanceMode";
+          node.organizer = {
+            "@type": "Organization",
+            name: shortComp === "MLS" ? "Major League Soccer" : (shortComp || "FIFA"),
+            url: "https://www.messistat.com/",
+          };
+          node.offers = {
+            "@type": "Offer",
+            url: `https://www.messistat.com/${lang}/latest-goal`,
+            price: "0",
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+            validFrom: g.date || "2026-01-01",
+          };
           if (g.date) { node.startDate = g.date; node.endDate = g.date; }
-          if (!/Inter Miami/i.test(g.team || "") && node.location && typeof node.location === "object") {
+          if (node.location && typeof node.location === "object") {
             node.location.name = g.venue;
             if (node.location.address && typeof node.location.address === "object") {
               const venParen = String(g.venue || "").match(/\(([^)]+)\)/);
               if (venParen) node.location.address.addressLocality = venParen[1];
               delete node.location.address.addressRegion;
-              node.location.address.addressCountry = "AR";
+              node.location.address.addressCountry = /Inter Miami/i.test(g.team || "") ? "US" : "AR";
             }
-          } else if (node.location && typeof node.location === "object") {
-            node.location.name = g.venue;
           }
           if (Array.isArray(node.competitor) && node.competitor.length >= 2) {
             node.competitor[0].name = g.team;

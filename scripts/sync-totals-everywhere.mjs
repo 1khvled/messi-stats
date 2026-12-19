@@ -114,7 +114,12 @@ const push = (re, to, kind) => rules.push({ re, to, kind });
 for (let n = goals - 6; n < goals; n++) push(bare(n), String(goals), "goals");
 
 // 2) Club goals: predecessors → current (bare, guarded).
-for (let n = club - 6; n < club; n++) push(bare(n), String(club), "club");
+//    Skip S.npgR (Ronaldo's Non-Penalty Goals) so a rivalry page never gets
+//    Ronaldo's NPG rewritten to Messi's club goals.
+for (let n = club - 6; n < club; n++) {
+  if (n === S.npgR) continue;
+  push(bare(n), String(club), "club");
+}
 
 // 3) Appearances in every separator format, format-preserving.
 for (const sep of [",", ".", " ", ""]) {
@@ -367,12 +372,15 @@ for (const rel of files) {
   const abs = path.join(root, rel);
   if (!fs.existsSync(abs)) continue;
   const isLatestGoal = /(^|[\\/])latest-goal\.html$/.test(rel);
+  const isRivalry = /(^|[\\/])messi-vs-ronaldo\.html$/.test(rel);
   let src = fs.readFileSync(abs, "utf8");
   let out = src;
 
   for (const { re, to, kind } of rules) {
     // latest-goal.html keeps its historical bare numerals (playlist/matrix).
     if (isLatestGoal && ["goals", "club", "apps", "g+a"].includes(kind)) continue;
+    // messi-vs-ronaldo.html is freshly generated from S right before this runs.
+    if (isRivalry && kind === "club") continue;
     re.lastIndex = 0;
     const m = out.match(re);
     if (!m) continue;
