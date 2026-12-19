@@ -1,8 +1,35 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-18T14:58:24.274Z",
+  "updatedAt": "2026-12-19T14:05:31.084Z",
   "deals": [
+    {
+      "id": "1003",
+      "url": "https://t.me/francedealsdz/1003",
+      "title": "Xiaomi Redmi Note 17 Pro Max 5G 8Go 256Go",
+      "price": "285€",
+      "code": null,
+      "region": "FR",
+      "postedAt": "2026-12-19T08:59:17+00:00"
+    },
+    {
+      "id": "1002",
+      "url": "https://t.me/francedealsdz/1002",
+      "title": "UGREEN Chargeur GaN 30W + Câble 1M",
+      "price": "10.86€",
+      "code": "SNAE02",
+      "region": "FR",
+      "postedAt": "2026-12-19T07:41:14+00:00"
+    },
+    {
+      "id": "999",
+      "url": "https://t.me/francedealsdz/999",
+      "title": "💦 Xiaomi Redmi Note 17 Pro 5g 6Gb 256Gb Smartphone European",
+      "price": "224€",
+      "code": "SNFR29",
+      "region": "FR",
+      "postedAt": "2026-12-18T21:11:35+00:00"
+    },
     {
       "id": "997",
       "url": "https://t.me/francedealsdz/997",
@@ -11,33 +38,6 @@
       "code": "FRCS39",
       "region": "FR",
       "postedAt": "2026-12-18T09:11:23+00:00"
-    },
-    {
-      "id": "995",
-      "url": "https://t.me/francedealsdz/995",
-      "title": "Blackview WAVE 7C Smartphone 6.56\" 5000mAh 16GB/64GB",
-      "price": "76€",
-      "code": "SNFR07",
-      "region": "FR",
-      "postedAt": "2026-12-17T15:47:41+00:00"
-    },
-    {
-      "id": "993",
-      "url": "https://t.me/francedealsdz/993",
-      "title": "T1 Android TV Box",
-      "price": "20.33€",
-      "code": "SNAE02",
-      "region": "FR",
-      "postedAt": "2026-12-16T13:53:20+00:00"
-    },
-    {
-      "id": "992",
-      "url": "https://t.me/francedealsdz/992",
-      "title": "REDMAGIC Astra 2 Gaming Tablet 12/256",
-      "price": "695€",
-      "code": "SNFR39",
-      "region": "FR",
-      "postedAt": "2026-12-16T12:41:19+00:00"
     }
   ]
 }
