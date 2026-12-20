@@ -221,6 +221,16 @@
       "source": "/en/:page.html",
       "destination": "/en/:page",
       "permanent": true
+    },
+    {
+      "source": "/trophies",
+      "destination": "/en/achievements",
+      "permanent": true
+    },
+    {
+      "source": "/en/trophies",
+      "destination": "/en/achievements",
+      "permanent": true
     }
   ],
   "rewrites": [

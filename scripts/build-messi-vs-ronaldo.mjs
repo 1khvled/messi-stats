@@ -2178,9 +2178,9 @@ ${JSON.stringify(jsonLd, null, 2)}
           </tr>
           <tr>
             <td class="left"><b>${t.statClubAssists}</b></td>
-            <td><b style="color:var(--accent);">349+</b></td>
+            <td><b style="color:var(--accent);">351</b></td>
             <td>216</td>
-            <td class="left"><span class="leader-badge-messi">Messi (+133)</span></td>
+            <td class="left"><span class="leader-badge-messi">Messi (+135)</span></td>
           </tr>
           <tr>
             <td class="left"><b>${t.statIntAssists}</b></td>

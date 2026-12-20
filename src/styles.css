@@ -7426,9 +7426,9 @@ iframe.safe-ad-top {
   box-shadow: 0 2px 8px rgba(22, 36, 58, 0.25);
 }
 [data-theme="dark"] .dash-team-btn.active {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #fff;
+  background: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: #09090b !important;
 }
 .dash-team-crest {
   width: 22px;
@@ -15164,4 +15164,270 @@ html[lang="ar"] .sister-ad { direction: rtl; }
   .ms-adsense-slot {
     display: none !important;
   }
+}
+
+
+/* =========================================================================
+   MESSISTATS FULL UI/UX BUG-SWEEP OVERRIDES
+   ========================================================================= */
+
+/* 1. Never hide content with opacity:0 scroll-reveal (prevents blank black gaps) */
+.reveal,
+main.wrap > *,
+body[data-page="timeline"] .tl-reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+/* 2. Hide unused empty image placeholders */
+img[src=""] {
+  display: none !important;
+}
+
+/* 3. Fix timeline 4.56:1 panoramic face crops (was height:220px at 1004px wide) */
+.tl-card-media {
+  max-width: 640px !important;
+}
+.tl-card-media img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 360px !important;
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover !important;
+  object-position: 50% 18% !important;
+}
+
+/* 4. Fix headless hero crop on /vs-real-madrid and La Liga trophy face crop */
+.clasico-showdown-card img,
+img[src*="messi-clasico"] {
+  object-fit: cover !important;
+  object-position: 50% 15% !important;
+  height: auto !important;
+  aspect-ratio: 16 / 9 !important;
+  max-height: 460px !important;
+}
+img[src*="cab-liga"] {
+  object-fit: cover !important;
+  object-position: 50% 18% !important;
+}
+
+/* 5. Balance 5-card Trophy Cabinet grid instead of 4+1 orphan row */
+@media (min-width: 901px) {
+  .cab-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important;
+  }
+}
+
+/* 6. Dark-mode image & crest fixes: no black bars inside white gear cards, visible Inter Miami crest */
+[data-theme="dark"] .gear-card-img {
+  background-color: #ffffff !important;
+}
+[data-theme="dark"] img[src*="miami.png"] {
+  filter: none !important;
+  background-color: #ffffff !important;
+  border-radius: 50% !important;
+  padding: 1px !important;
+  box-sizing: border-box !important;
+}
+[data-theme="dark"] .dash-team-crest,
+[data-theme="dark"] .pill-crest,
+[data-theme="dark"] .crest-img,
+[data-theme="dark"] .rail-mark {
+  background-color: transparent !important;
+}
+
+/* 7. High-contrast active filter pill on /dashboard & readable Kit CTA on /latest-goal */
+[data-theme="dark"] .dash-team-btn.active {
+  background: var(--brand) !important;
+  border-color: var(--brand) !important;
+  color: #ffffff !important;
+}
+[data-theme="dark"] .dash-team-btn.active .dash-team-goals {
+  background: rgba(0, 0, 0, 0.16) !important;
+  color: #09090b !important;
+}
+.lg-cpa-card.lg-cpa-kit a,
+.lg-cpa-card.lg-cpa-kit .lg-cpa-btn {
+  background: #f59e0b !important;
+  border-color: #f59e0b !important;
+  color: #09090b !important;
+  font-weight: 800 !important;
+}
+
+/* 8. Fix double dropdown arrows on /birthday <select> controls */
+.bday-select {
+  appearance: auto !important;
+  -webkit-appearance: menulist !important;
+  background-image: none !important;
+  padding-right: 12px !important;
+}
+
+/* 9. Fix collapsed desktop sidebar section headers & expanded badge stretch */
+@media (min-width: 1100px) {
+  html[data-rail="collapsed"] .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail:hover .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail:focus-within .rail-nav-group-label,
+  html[data-rail="collapsed"] .rail nav a .rail-item-meta,
+  html[data-rail="collapsed"] .rail nav a .rail-link-text {
+    display: none !important;
+  }
+  html[data-rail="collapsed"] .rail {
+    overflow: hidden !important;
+  }
+}
+@media (min-width: 901px) and (max-width: 1099px) {
+  html:not([data-rail="expanded"]) .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail:hover .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail:focus-within .rail-nav-group-label,
+  html:not([data-rail="expanded"]) .rail nav a .rail-item-meta,
+  html:not([data-rail="expanded"]) .rail nav a .rail-link-text {
+    display: none !important;
+  }
+  html:not([data-rail="expanded"]) .rail {
+    overflow: hidden !important;
+  }
+}
+@media (min-width: 901px) {
+  .rail nav a .rail-link-text {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+  .rail nav a .rail-item-meta {
+    flex: 0 0 auto !important;
+    min-width: auto !important;
+    width: auto !important;
+    overflow: visible !important;
+  }
+}
+
+/* 10. Flush mobile bottom tab bar (zero 4px bleed-through gap, no truncation, no glow) */
+@media (max-width: 900px) {
+  .rail {
+    position: fixed !important;
+    inset: auto 0 0 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    border: 0 !important;
+    border-top: 1px solid var(--line) !important;
+    background: var(--card) !important;
+    box-shadow: none !important;
+    padding: 5px 6px calc(5px + env(safe-area-inset-bottom, 0px)) !important;
+    z-index: 9999 !important;
+  }
+  [data-theme="dark"] .rail {
+    background: var(--surface) !important;
+    border-top-color: var(--line) !important;
+  }
+  .rail nav {
+    padding: 0 !important;
+    gap: 2px !important;
+    overflow: hidden !important;
+  }
+  .rail nav a {
+    flex: 1 1 0% !important;
+    min-width: 0 !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 5px 2px !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+    transform: none !important;
+    gap: 3px !important;
+    justify-content: center !important;
+  }
+  .rail nav a .rail-item-meta,
+  .rail nav a .nav-badge-hot {
+    display: none !important;
+  }
+  .rail nav a .rail-link-text {
+    display: block !important;
+    font-size: 0.64rem !important;
+    font-weight: 600 !important;
+    line-height: 1.15 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+  .rail nav a.on,
+  .rail nav a[aria-current="page"] {
+    box-shadow: none !important;
+  }
+  .page {
+    padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+  .back-to-top-btn {
+    width: 34px !important;
+    height: 34px !important;
+    right: 10px !important;
+    bottom: calc(68px + env(safe-area-inset-bottom, 0px)) !important;
+    opacity: 0.88 !important;
+  }
+  .tug-arena-head {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+  }
+}
+
+/* 11. Mobile drawer stat label collision fix */
+.mobile-drawer-stats-card {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 6px !important;
+  padding: 12px 10px !important;
+}
+.mobile-drawer-stat .lbl {
+  font-size: 0.62rem !important;
+  line-height: 1.2 !important;
+  display: block !important;
+}
+.mobile-drawer-link .drawer-badge {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+
+/* 12. Responsive scrollable tables & edge fade on pill strips */
+.table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 600px) {
+  .data-table th,
+  .data-table td {
+    padding: 8px 7px !important;
+    font-size: 0.78rem !important;
+  }
+  .comparison-toc,
+  .gear-filter-tabs,
+  .quick-jump-bar {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 0%, #000 88%, transparent 100%);
+    padding-right: 22px !important;
+  }
+}
+
+/* 13. Road to 1,000 exact midpoint label */
+.road-1000-axis {
+  position: relative !important;
+  display: flex !important;
+  justify-content: space-between !important;
+}
+.road-1000-axis > span:nth-child(2) {
+  position: absolute !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  white-space: nowrap !important;
+}
+
+img[src*="era-2023-ballon8"] {
+  object-position: 50% 6% !important;
 }
