@@ -1,8 +1,26 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-19T14:05:31.084Z",
+  "updatedAt": "2026-12-21T17:52:03.006Z",
   "deals": [
+    {
+      "id": "1012",
+      "url": "https://t.me/francedealsdz/1012",
+      "title": "Trottinette électrique iScooter W3C 36V 500W 8.5\"",
+      "price": "90€",
+      "code": "FRBBC06",
+      "region": "FR",
+      "postedAt": "2026-12-21T13:02:15+00:00"
+    },
+    {
+      "id": "1011",
+      "url": "https://t.me/francedealsdz/1011",
+      "title": "Realme C100d 4G 8000mAh 45W Fast Charge 120Hz Helio G92 Max IP64",
+      "price": "118€",
+      "code": "BDES10",
+      "region": "ES",
+      "postedAt": "2026-12-21T11:02:49+00:00"
+    },
     {
       "id": "1003",
       "url": "https://t.me/francedealsdz/1003",
@@ -20,24 +38,6 @@
       "code": "SNAE02",
       "region": "FR",
       "postedAt": "2026-12-19T07:41:14+00:00"
-    },
-    {
-      "id": "999",
-      "url": "https://t.me/francedealsdz/999",
-      "title": "💦 Xiaomi Redmi Note 17 Pro 5g 6Gb 256Gb Smartphone European",
-      "price": "224€",
-      "code": "SNFR29",
-      "region": "FR",
-      "postedAt": "2026-12-18T21:11:35+00:00"
-    },
-    {
-      "id": "997",
-      "url": "https://t.me/francedealsdz/997",
-      "title": "Tablette HONOR MagicPad 4, version européenne, batterie 10100",
-      "price": "568€",
-      "code": "FRCS39",
-      "region": "FR",
-      "postedAt": "2026-12-18T09:11:23+00:00"
     }
   ]
 }
