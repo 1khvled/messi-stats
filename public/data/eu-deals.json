@@ -1,8 +1,35 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-21T17:52:03.006Z",
+  "updatedAt": "2026-12-22T15:50:20.277Z",
   "deals": [
+    {
+      "id": "1016",
+      "url": "https://t.me/francedealsdz/1016",
+      "title": "Tablette Honor Pad X8b 11\" 6/256 Go",
+      "price": "129€",
+      "code": "BDES10",
+      "region": "ES",
+      "postedAt": "2026-12-22T09:32:28+00:00"
+    },
+    {
+      "id": "1015",
+      "url": "https://t.me/francedealsdz/1015",
+      "title": "Oneplus Nord Ce6 Smartphone Global Version 8+256Gb 7500Mah",
+      "price": "260€",
+      "code": "FRBBC30",
+      "region": "FR",
+      "postedAt": "2026-12-22T09:26:19+00:00"
+    },
+    {
+      "id": "1014",
+      "url": "https://t.me/francedealsdz/1014",
+      "title": "WALRAM SSD SATA 512GB",
+      "price": "28.06€",
+      "code": "BDQT04",
+      "region": "FR",
+      "postedAt": "2026-12-21T23:08:19+00:00"
+    },
     {
       "id": "1012",
       "url": "https://t.me/francedealsdz/1012",
@@ -11,33 +38,6 @@
       "code": "FRBBC06",
       "region": "FR",
       "postedAt": "2026-12-21T13:02:15+00:00"
-    },
-    {
-      "id": "1011",
-      "url": "https://t.me/francedealsdz/1011",
-      "title": "Realme C100d 4G 8000mAh 45W Fast Charge 120Hz Helio G92 Max IP64",
-      "price": "118€",
-      "code": "BDES10",
-      "region": "ES",
-      "postedAt": "2026-12-21T11:02:49+00:00"
-    },
-    {
-      "id": "1003",
-      "url": "https://t.me/francedealsdz/1003",
-      "title": "Xiaomi Redmi Note 17 Pro Max 5G 8Go 256Go",
-      "price": "285€",
-      "code": null,
-      "region": "FR",
-      "postedAt": "2026-12-19T08:59:17+00:00"
-    },
-    {
-      "id": "1002",
-      "url": "https://t.me/francedealsdz/1002",
-      "title": "UGREEN Chargeur GaN 30W + Câble 1M",
-      "price": "10.86€",
-      "code": "SNAE02",
-      "region": "FR",
-      "postedAt": "2026-12-19T07:41:14+00:00"
     }
   ]
 }
