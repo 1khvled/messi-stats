@@ -21,7 +21,7 @@ let RONALDO_DATA = null;
 try {
   RONALDO_DATA = JSON.parse(fs.readFileSync(path.join(rootDir, "public", "data", "ronaldo.json"), "utf8"));
 } catch (e) { void e; }
-RONALDO_DATA = RONALDO_DATA || { penalties: 185, penaltyAttempts: 223, freeKicks: 65 };
+RONALDO_DATA = RONALDO_DATA || { penalties: 186, penaltyAttempts: 224, freeKicks: 65 };
 
   // The penalty line and the big-chances line: one source each.
   //
@@ -31,8 +31,8 @@ RONALDO_DATA = RONALDO_DATA || { penalties: 185, penaltyAttempts: 223, freeKicks
   const PEN = {
     messiGoals: S.byFinish ? (S.goals - S.npg) : 110,
     messiAttempts: 141,
-    ronaldoGoals: RONALDO_DATA.penalties ?? S.rPenalties ?? 185,
-    ronaldoAttempts: RONALDO_DATA.penaltyAttempts ?? S.rPenaltyAttempts ?? 223,
+    ronaldoGoals: RONALDO_DATA.penalties ?? S.rPenalties ?? 186,
+    ronaldoAttempts: RONALDO_DATA.penaltyAttempts ?? S.rPenaltyAttempts ?? 224,
   };
   const FK_RONALDO = RONALDO_DATA.freeKicks ?? S.rFreeKicks ?? 65;
   const BIG_CHANCES = { messi: 430, ronaldo: 210 };

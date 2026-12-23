@@ -1,12 +1,12 @@
 {
   "assists": 263,
-  "appearances": 1351,
+  "appearances": 1352,
   "freeKicks": 65,
-  "goals": 991,
+  "goals": 992,
   "hatTricks": 67,
   "methodologyNote": "Official senior career tally. Cross-checked 2026-11-26: Saudi Pro League + messivsronaldo.app All Time Career. Live total: 987 goals across 1,345 appearances.",
-  "penalties": 185,
-  "penaltyAttempts": 223,
+  "penalties": 186,
+  "penaltyAttempts": 224,
   "source": "messivsronaldo.app All Time Career (cross-checked vs our messi-data.json)",
-  "updated": "2026-12-20"
+  "updated": "2026-12-23"
 }
