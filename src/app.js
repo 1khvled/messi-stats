@@ -1469,7 +1469,12 @@ function mountAdsenseSlots() {
     id: "Iklan"
   };
   const adLabel = AD_LABELS[getCurrentLangCode()] || AD_LABELS.en;
-  const isLocal = location.hostname === "localhost" || location.hostname === "127.0.0.1" || location.hostname === "";
+  const host = (location.hostname || "").toLowerCase();
+  const isLocal =
+    host === "localhost" ||
+    host === "127.0.0.1" ||
+    host === "" ||
+    host.endsWith(".vercel.app");
 
   if (!isLocal && !document.querySelector('script[src*="adsbygoogle.js"]')) {
     const s = document.createElement("script");
@@ -1485,6 +1490,7 @@ function mountAdsenseSlots() {
     const wrap = document.createElement("aside");
     wrap.className = `ms-adsense-slot ms-adsense-slot--${slotKey}`;
     wrap.dataset.adSlot = slotId;
+    wrap.dataset.slotKey = slotKey;
     wrap.setAttribute("aria-label", `${adLabel} (${slotKey})`);
 
     const lbl = document.createElement("div");
@@ -1515,7 +1521,7 @@ function mountAdsenseSlots() {
 
     wrap.appendChild(lbl);
     wrap.appendChild(ins);
-    mountedIns.push(ins);
+    mountedIns.push({ slotKey, wrap, ins });
     return wrap;
   }
 
@@ -1573,6 +1579,8 @@ function mountAdsenseSlots() {
 
   if (!isLocal) {
     const pushUnit = (ins) => {
+      if (!ins || ins.dataset.msPushed === "1") return;
+      ins.dataset.msPushed = "1";
       try {
         if (ins.isConnected && ins.offsetWidth > 0) {
           (window.adsbygoogle = window.adsbygoogle || []).push({});
@@ -1587,7 +1595,34 @@ function mountAdsenseSlots() {
         }
       } catch (_) {}
     };
-    mountedIns.forEach(pushUnit);
+
+    // Push top slot immediately; lazy-push mid & footer only when scrolled near viewport
+    // to boost Active View Viewability (eliminates 7–24% viewable unseen impressions).
+    const lazySlots = [];
+    for (const item of mountedIns) {
+      if (item.slotKey === "top" || typeof IntersectionObserver === "undefined") {
+        pushUnit(item.ins);
+      } else {
+        lazySlots.push(item);
+      }
+    }
+
+    if (lazySlots.length && typeof IntersectionObserver !== "undefined") {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            const match = lazySlots.find((x) => x.wrap === entry.target);
+            if (match) {
+              pushUnit(match.ins);
+              io.unobserve(entry.target);
+            }
+          }
+        },
+        { rootMargin: "250px 0px", threshold: 0.01 }
+      );
+      lazySlots.forEach((item) => io.observe(item.wrap));
+    }
   }
 }
 

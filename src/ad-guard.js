@@ -306,9 +306,9 @@
 
   /* --------------------------------------------------------------- wiring */
   function injectAdSense() {
-    // Skip on localhost / 127.0.0.1 (dev environment).
+    // Skip on localhost / 127.0.0.1 / Vercel preview URLs.
     const hostname = location.hostname;
-    if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '') return;
+    if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '' || hostname.endsWith('.vercel.app')) return;
 
     // Skip when owner ad-free mode is active (either URL param or localStorage).
     // ?owner=1 is checked first so the owner NEVER self-triggers AdSense impressions.
@@ -330,6 +330,26 @@
     s.crossOrigin = 'anonymous';
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8397501846754760';
     document.head.appendChild(s);
+
+    // Inject Google Ad Blocking Recovery (Funding Choices) tag.
+    if (!document.querySelector('script[src*="fundingchoicesmessages.google.com"]')) {
+      const fc = document.createElement('script');
+      fc.async = true;
+      fc.src = 'https://fundingchoicesmessages.google.com/i/pub-8397501846754760?ers=1';
+      document.head.appendChild(fc);
+      (function signalGooglefcPresent() {
+        if (!window.frames['googlefcPresent']) {
+          if (document.body) {
+            const iframe = document.createElement('iframe');
+            iframe.style.cssText = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px; display: none;';
+            iframe.name = 'googlefcPresent';
+            document.body.appendChild(iframe);
+          } else {
+            setTimeout(signalGooglefcPresent, 0);
+          }
+        }
+      })();
+    }
   }
 
   function init() {
