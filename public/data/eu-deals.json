@@ -1,8 +1,17 @@
 {
   "channel": "francedealsdz",
   "channelUrl": "https://t.me/francedealsdz",
-  "updatedAt": "2026-12-23T15:45:35.358Z",
+  "updatedAt": "2026-12-24T15:39:53.428Z",
   "deals": [
+    {
+      "id": "1021",
+      "url": "https://t.me/francedealsdz/1021",
+      "title": "WALRAM SSD SATA 512GB",
+      "price": "28.06€",
+      "code": "BDQT04",
+      "region": "FR",
+      "postedAt": "2026-12-23T22:26:12+00:00"
+    },
     {
       "id": "1017",
       "url": "https://t.me/francedealsdz/1017",
@@ -29,15 +38,6 @@
       "code": "FRBBC30",
       "region": "FR",
       "postedAt": "2026-12-22T09:26:19+00:00"
-    },
-    {
-      "id": "1014",
-      "url": "https://t.me/francedealsdz/1014",
-      "title": "WALRAM SSD SATA 512GB",
-      "price": "28.06€",
-      "code": "BDQT04",
-      "region": "FR",
-      "postedAt": "2026-12-21T23:08:19+00:00"
     }
   ]
 }
