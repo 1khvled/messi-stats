@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-27T15:17:00.433Z",
+  "updatedAt": "2026-12-28T18:57:09.544Z",
   "source": "Google Search Console API",
   "primary": {
     "domain": "messistat.com",
     "siteUrl": "https://www.messistat.com/",
     "activeDays": 28,
-    "periodStart": "2026-11-30",
-    "periodEnd": "2026-12-27",
-    "periodLabel": "Nov 30 – Dec 27, 2026",
-    "chartRangeLabel": "Dec 20–26",
-    "impressions": 656191,
-    "clicks": 1908,
+    "periodStart": "2026-12-01",
+    "periodEnd": "2026-12-28",
+    "periodLabel": "Dec 1–28, 2026",
+    "chartRangeLabel": "Dec 21–27",
+    "impressions": 683876,
+    "clicks": 2001,
     "ctr": 0.29,
     "avgPosition": 6.7,
     "peakDay": {
@@ -19,20 +19,9 @@
       "impressions": 80331,
       "clicks": 202
     },
-    "wkGrowthPct": 26,
-    "trendLabel": "+26% wk/wk",
+    "wkGrowthPct": 46,
+    "trendLabel": "+46% wk/wk",
     "daily": [
-      {
-        "date": "2026-12-20",
-        "label": "Dec 20",
-        "impressions": 5108,
-        "clicks": 17,
-        "ctr": 0.33,
-        "position": 5.7,
-        "imprPct": 6,
-        "clickPct": 8,
-        "isPeak": false
-      },
       {
         "date": "2026-12-21",
         "label": "Dec 21",
@@ -91,12 +80,23 @@
       {
         "date": "2026-12-26",
         "label": "Dec 26",
-        "impressions": 43459,
-        "clicks": 89,
-        "ctr": 0.2,
+        "impressions": 43466,
+        "clicks": 90,
+        "ctr": 0.21,
         "position": 6.5,
         "imprPct": 54,
-        "clickPct": 44,
+        "clickPct": 45,
+        "isPeak": false
+      },
+      {
+        "date": "2026-12-27",
+        "label": "Dec 27",
+        "impressions": 37428,
+        "clicks": 119,
+        "ctr": 0.32,
+        "position": 6.2,
+        "imprPct": 47,
+        "clickPct": 59,
         "isPeak": false
       }
     ],
@@ -104,63 +104,63 @@
       {
         "code": "egy",
         "name": "Egypt",
-        "impressions": 42725,
-        "clicks": 69,
+        "impressions": 43866,
+        "clicks": 74,
         "pct": 100
       },
       {
         "code": "usa",
         "name": "United States",
-        "impressions": 30468,
-        "clicks": 46,
-        "pct": 71
+        "impressions": 31727,
+        "clicks": 47,
+        "pct": 72
       },
       {
         "code": "idn",
         "name": "Indonesia",
-        "impressions": 28351,
-        "clicks": 48,
-        "pct": 66
+        "impressions": 29691,
+        "clicks": 51,
+        "pct": 68
       },
       {
         "code": "irq",
         "name": "Iraq",
-        "impressions": 28270,
-        "clicks": 33,
+        "impressions": 28790,
+        "clicks": 34,
         "pct": 66
       },
       {
         "code": "sau",
         "name": "Saudi Arabia",
-        "impressions": 26750,
+        "impressions": 27509,
         "clicks": 34,
         "pct": 63
       },
       {
         "code": "syr",
         "name": "SYR",
-        "impressions": 25109,
-        "clicks": 23,
-        "pct": 59
+        "impressions": 25653,
+        "clicks": 26,
+        "pct": 58
       }
     ],
     "devices": [
       {
         "device": "mobile",
-        "impressions": 583960,
-        "clicks": 1666,
+        "impressions": 608918,
+        "clicks": 1752,
         "sharePct": 89
       },
       {
         "device": "desktop",
-        "impressions": 55360,
-        "clicks": 196,
+        "impressions": 57158,
+        "clicks": 199,
         "sharePct": 8
       },
       {
         "device": "tablet",
-        "impressions": 16871,
-        "clicks": 46,
+        "impressions": 17800,
+        "clicks": 50,
         "sharePct": 3
       }
     ]
@@ -169,34 +169,23 @@
     "domain": "ronaldostats.site",
     "siteUrl": "sc-domain:ronaldostats.site",
     "activeDays": 28,
-    "periodStart": "2026-11-27",
-    "periodEnd": "2026-12-26",
-    "periodLabel": "Nov 27 – Dec 26, 2026",
-    "chartRangeLabel": "Dec 20–26",
-    "impressions": 150,
+    "periodStart": "2026-11-29",
+    "periodEnd": "2026-12-28",
+    "periodLabel": "Nov 29 – Dec 28, 2026",
+    "chartRangeLabel": "Dec 21–27",
+    "impressions": 133,
     "clicks": 0,
     "ctr": 0,
-    "avgPosition": 56.6,
+    "avgPosition": 57.6,
     "peakDay": {
-      "date": "2026-11-27",
-      "label": "Nov 27",
-      "impressions": 15,
+      "date": "2026-12-02",
+      "label": "Dec 2",
+      "impressions": 14,
       "clicks": 0
     },
     "wkGrowthPct": null,
-    "trendLabel": "15/day peak",
+    "trendLabel": "14/day peak",
     "daily": [
-      {
-        "date": "2026-12-20",
-        "label": "Dec 20",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0,
-        "position": 78,
-        "imprPct": 20,
-        "clickPct": 4,
-        "isPeak": false
-      },
       {
         "date": "2026-12-21",
         "label": "Dec 21",
@@ -262,62 +251,73 @@
         "imprPct": 60,
         "clickPct": 4,
         "isPeak": false
+      },
+      {
+        "date": "2026-12-27",
+        "label": "Dec 27",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0,
+        "position": 74,
+        "imprPct": 20,
+        "clickPct": 4,
+        "isPeak": false
       }
     ],
     "countries": [
       {
         "code": "bra",
         "name": "Brazil",
-        "impressions": 23,
+        "impressions": 17,
         "clicks": 0,
         "pct": 100
-      },
-      {
-        "code": "gbr",
-        "name": "United Kingdom",
-        "impressions": 6,
-        "clicks": 0,
-        "pct": 26
       },
       {
         "code": "col",
         "name": "Colombia",
         "impressions": 5,
         "clicks": 0,
-        "pct": 22
+        "pct": 29
       },
       {
-        "code": "esp",
-        "name": "Spain",
+        "code": "gbr",
+        "name": "United Kingdom",
         "impressions": 4,
         "clicks": 0,
-        "pct": 17
+        "pct": 24
       },
       {
         "code": "ind",
         "name": "India",
         "impressions": 4,
         "clicks": 0,
-        "pct": 17
+        "pct": 24
       },
       {
         "code": "chl",
         "name": "Chile",
         "impressions": 3,
         "clicks": 0,
-        "pct": 13
+        "pct": 18
+      },
+      {
+        "code": "ecu",
+        "name": "Ecuador",
+        "impressions": 3,
+        "clicks": 0,
+        "pct": 18
       }
     ],
     "devices": [
       {
         "device": "desktop",
-        "impressions": 89,
+        "impressions": 78,
         "clicks": 0,
         "sharePct": 59
       },
       {
         "device": "mobile",
-        "impressions": 58,
+        "impressions": 52,
         "clicks": 0,
         "sharePct": 39
       },
@@ -330,8 +330,8 @@
     ]
   },
   "combined": {
-    "impressions": 656341,
-    "clicks": 1908,
+    "impressions": 684009,
+    "clicks": 2001,
     "properties": 2
   }
 }
